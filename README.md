@@ -2,7 +2,7 @@
 
 Un joven dragón de cristal despierta en un mundo cubierto de ceniza. Juego de acción y exploración en pixel art para PC, en español.
 
-**[Descargar la última versión](https://github.com/valentinmontesdeoca2-spec/azhrak-releases/releases/latest)**
+**[Descargar la última versión](https://github.com/vjaeden/azhrak-releases/releases/latest)**
 
 ## Cómo jugar
 
